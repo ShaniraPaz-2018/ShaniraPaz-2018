@@ -1,4 +1,4 @@
-# Hola, soy Shanira 👋
+# Hola, soy Shanira 
 
 Estudiante de la **Tecnicatura Superior en Informática**, en el tramo final de la carrera.
 Busco mi **primera oportunidad laboral** en tecnología y quiero seguir aprendiendo haciendo.
